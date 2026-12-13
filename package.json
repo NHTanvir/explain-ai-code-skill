@@ -1,0 +1,13 @@
+{
+  "name": "explain-ai-code-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Markdown lint tooling for the explain-ai-code agent skill.",
+  "license": "MIT",
+  "scripts": {
+    "lint:md": "markdownlint-cli2"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}

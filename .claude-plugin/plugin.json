@@ -1,0 +1,13 @@
+{
+  "name": "explain-ai-code",
+  "version": "0.1.0",
+  "description": "Explain, quiz or interview yourself on the code your AI agent just wrote, then keep a doc you can defend.",
+  "author": {
+    "name": "NHTanvir",
+    "url": "https://github.com/NHTanvir"
+  },
+  "homepage": "https://github.com/NHTanvir/explain-ai-code-skill",
+  "repository": "https://github.com/NHTanvir/explain-ai-code-skill",
+  "license": "MIT",
+  "keywords": ["code-explanation", "code-review", "ai-generated-code", "socratic-learning", "interview-prep"]
+}

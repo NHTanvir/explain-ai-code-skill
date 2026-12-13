@@ -1,0 +1,15 @@
+{
+  "name": "explain-ai-code-skill",
+  "owner": {
+    "name": "NHTanvir",
+    "url": "https://github.com/NHTanvir"
+  },
+  "plugins": [
+    {
+      "name": "explain-ai-code",
+      "source": "./",
+      "description": "Explain, quiz or interview yourself on the code your AI agent just wrote, then keep a doc you can defend.",
+      "version": "0.1.0"
+    }
+  ]
+}
