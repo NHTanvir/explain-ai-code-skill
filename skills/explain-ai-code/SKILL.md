@@ -15,7 +15,7 @@ Parse the user's request: `/explain-ai-code [explain|quiz|interview] [--staged |
 
 Run the helper from this skill's folder and read its output before saying anything:
 
-```
+```text
 python3 scripts/scope.py [--staged | --since REF | --commits A..B] [--files PATH ...]
 ```
 
@@ -25,7 +25,7 @@ Use `python` instead of `python3` on Windows. The output lists changed files wit
 
 Read the hunks and build a list of at most 7 decisions, most important first. A decision is a choice where a reasonable developer could have done something else: a data structure, a library, an error path, a boundary, a default, a concurrency or caching choice. Skip formatting and renames. Use this exact format:
 
-```
+```text
 D1 · what was done · likely why · alternative · risk · path/to/file.py:42
 ```
 
@@ -65,7 +65,7 @@ At the end of every mode, write `docs/explain/<YYYY-MM-DD>-<slug>.md` using `tem
 
 Then tell the user they can export the Q&A to Anki:
 
-```
+```text
 python3 scripts/flashcards.py docs/explain/<file>.md
 ```
 
